@@ -1,0 +1,140 @@
+.sectionWrapper {
+  background-color: #F8FAFC;
+  color: #0F172A;
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+  padding-left: 10% !important;
+  padding-right: 10% !important;
+  width: 100%;
+}
+
+.chapterSubtitle {
+  color: rgba(13, 17, 29, 0.85);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.headingText {
+  font-size: 44px;
+  font-weight: 700;
+  color: rgba(13, 17, 29, 1);
+  line-height: 1.2;
+  max-width: 800px;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.headingSubColor {
+  color: rgba(82, 88, 102, 1);
+}
+
+.testimonialCard {
+  background: linear-gradient(180deg, rgba(13, 17, 29, 0.06) 0%, rgba(13, 17, 29, 0.02) 100%);
+  border-top: 1px solid rgba(13, 17, 29, 0.1);
+  border-left: 1px solid rgba(13, 17, 29, 0.06);
+  border-right: 1px solid rgba(13, 17, 29, 0.06);
+  border-bottom: 1px solid rgba(13, 17, 29, 0.06);
+  border-radius: 26px;
+  padding: 1.5rem 1.75rem 2.25rem 1.75rem;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.cardRightGlow {
+  position: absolute;
+  top: -30%;
+  right: -30%;
+  width: 220px;
+  height: 320px;
+  background: rgba(196, 123, 255, 0.35);
+  filter: blur(80px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.testimonialCard:hover {
+  transform: translateY(-3px);
+  border-top-color: rgba(115, 130, 255, 0.45);
+  box-shadow: 0px 0px 80px -10px rgba(115, 130, 255, 0.25);
+}
+
+.cardIconImg {
+  height: 12px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 0.75rem;
+  position: relative;
+  z-index: 2;
+  display: block;
+}
+
+.quoteText {
+  font-size: 15.5px;
+  font-weight: 400;
+  color: rgba(13, 17, 29, 0.9);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.cardFooter {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 0.5rem;
+}
+
+.roleDivider {
+  height: 1px;
+  background-color: rgba(13, 17, 29, 0.08);
+  margin-bottom: 1rem;
+}
+
+.roleDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #C47BFF;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.roleText {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(82, 88, 102, 1);
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .sectionWrapper {
+    padding-left: 5% !important;
+    padding-right: 5% !important;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .headingText {
+    font-size: 26px;
+  }
+
+  .testimonialCard {
+    height: auto;
+    min-height: 200px;
+    padding: 1.25rem 1.5rem 1.75rem 1.5rem;
+  }
+
+  .quoteText {
+    font-size: 14px;
+  }
+}

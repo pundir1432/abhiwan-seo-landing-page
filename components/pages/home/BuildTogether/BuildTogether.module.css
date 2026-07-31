@@ -1,0 +1,235 @@
+.sectionWrapper {
+  background-color: #050816;
+  color: #F0F6FC;
+  padding-top: 10rem;
+  padding-bottom: 10rem;
+  padding-left: 10% !important;
+  padding-right: 10% !important;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.topLine {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(180deg, rgba(196, 123, 255, 0.6) 0%, rgba(196, 123, 255, 0) 100%);
+  pointer-events: none;
+}
+
+.topGlowDot {
+  position: absolute;
+  top: 50px;
+  left: 65%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #C47BFF;
+  box-shadow: 0 0 12px #C47BFF;
+  pointer-events: none;
+}
+
+.bottomLine {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(0deg, rgba(196, 123, 255, 0.6) 0%, rgba(196, 123, 255, 0) 100%);
+  pointer-events: none;
+}
+
+.bottomGlowDot {
+  position: absolute;
+  bottom: 40px;
+  left: 65%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #C47BFF;
+  box-shadow: 0 0 12px #C47BFF;
+  pointer-events: none;
+}
+
+.cardContainer {
+  background: rgba(8, 11, 30, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2rem;
+  padding: 3.5rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.chapterSubtitle {
+  color: rgba(240, 246, 252, 0.85);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.chapterDivider {
+  display: inline-block;
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(115, 130, 255, 0.6) 0%, rgba(115, 130, 255, 0) 100%);
+  vertical-align: middle;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.headingText {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #F0F6FC;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.purpleGradientText {
+  background: linear-gradient(90deg, #F0F6FC 0%, #C47BFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.descriptionText {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(157, 165, 181, 1);
+  line-height: 1.6;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 2rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15.5px;
+  font-weight: 400;
+  color: rgba(157, 165, 181, 1);
+}
+
+.checkIcon {
+  color: #C47BFF;
+  font-size: 14px;
+}
+
+.formInput {
+  background-color: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  color: #F0F6FC;
+  padding: 14px 18px;
+  font-size: 14px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.formInput:focus {
+  outline: none;
+  border-color: rgba(196, 123, 255, 0.5);
+  box-shadow: 0 0 15px rgba(196, 123, 255, 0.2);
+  background-color: rgba(15, 23, 42, 0.8);
+}
+
+.formInput::placeholder {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(157, 165, 181, 1);
+}
+
+.btnSubmit {
+  background: rgba(255, 255, 255, 1);
+  color: #0F172A;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 14px 28px;
+  border-radius: 50px;
+  border: none;
+  box-shadow: 0px 0px 80px -10px rgba(115, 130, 255, 0.45);
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.btnSubmit:hover {
+  background-color: #E2E8F0;
+  transform: translateY(3px);
+  box-shadow: 0px 0px 80px -5px rgba(115, 130, 255, 0.6);
+}
+
+.formSubtext {
+  font-size: 12px;
+  color: rgba(157, 165, 181, 0.7);
+  margin-top: 1rem;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .sectionWrapper {
+    padding-left: 5% !important;
+    padding-right: 5% !important;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .topLine,
+  .topGlowDot,
+  .bottomLine,
+  .bottomGlowDot {
+    display: none;
+  }
+
+  .cardContainer {
+    padding: 0;
+    border-radius: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .headingText {
+    font-size: 28px;
+  }
+
+  .descriptionText {
+    font-size: 14px;
+  }
+
+  .featureItem {
+    font-size: 14px;
+  }
+
+  .formInput {
+    padding: 12px 16px;
+  }
+
+  .btnSubmit {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 24px;
+  }
+
+  .formSubtext {
+    text-align: center;
+  }
+}

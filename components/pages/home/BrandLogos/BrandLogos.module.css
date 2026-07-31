@@ -1,0 +1,87 @@
+.brandSection {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  background-color: #06091A;
+  padding-left: 10% !important;
+  padding-right: 10% !important;
+  width: 100%;
+}
+
+.brandLabel {
+  font-size: 13px;
+  color: #94A3B8;
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.logosRowContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE and Edge */
+}
+
+.logosRowContainer::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Opera */
+}
+
+.brandLogoImg {
+  height: 46.71px;
+  width: auto;
+  max-width: 130px;
+  object-fit: contain;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+  flex-shrink: 0;
+}
+
+.brandLogoImg:hover {
+  opacity: 1;
+}
+
+/* Philips logo fix for white background box */
+.philipsLogo {
+  filter: invert(1);
+  mix-blend-mode: screen;
+}
+
+/* Mobile Loop Carousel (Showing 2 logos at a time, sliding 1-by-1 in an infinite loop) */
+@keyframes marqueeMobile {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.mobileMarqueeWrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.mobileMarqueeTrack {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: marqueeMobile 18s linear infinite;
+}
+
+.mobileLogoItem {
+  width: 42vw;
+  max-width: 170px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+}

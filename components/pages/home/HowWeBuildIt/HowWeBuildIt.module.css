@@ -1,0 +1,172 @@
+.sectionWrapper {
+  background-color: #F8FAFC;
+  color: #0F172A;
+  padding-top: 7rem;
+  padding-bottom: 7.5rem;
+  padding-left: 10% !important;
+  padding-right: 10% !important;
+  width: 100%;
+}
+
+.chapterSubtitle {
+  color: rgba(13, 17, 29, 0.85);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.chapterDivider {
+  display: inline-block;
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(115, 130, 255, 0.6) 0%, rgba(115, 130, 255, 0) 100%);
+  vertical-align: middle;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.headingText {
+  font-size: 44px;
+  font-weight: 700;
+  color: rgba(13, 17, 29, 1);
+  line-height: 1.2;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.timelineContainer {
+  position: relative;
+  margin-top: 3.5rem;
+}
+
+.timelineLine {
+  position: absolute;
+  top: 68px;
+  left: calc(100% / 18);
+  right: calc(100% / 18);
+  height: 2px;
+  background-color: rgba(196, 123, 255, 0.5);
+  z-index: 1;
+}
+
+.timelineNode {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background-color: #E2E8F0;
+  border: 1px solid #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  color: rgba(13, 17, 29, 1);
+  margin: 0 auto 1.5rem auto;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.timelineNodeActive {
+  border: 2px solid rgba(0, 54, 255, 0.5);
+}
+
+.stepTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(13, 17, 29, 1);
+  margin-bottom: 6px;
+}
+
+.stepDesc {
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(13, 17, 29, 1);
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+/* ===== MOBILE CARD LIST ===== */
+.mobileCardList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 2rem;
+  position: relative;
+}
+
+.mobileCardList::before {
+  content: '';
+  position: absolute;
+  left: 28px;
+  top: 56px;
+  bottom: 28px;
+  width: 1px;
+  background-color: rgba(13, 17, 29, 0.1);
+  z-index: 0;
+}
+
+.mobileCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.mobileNodeWrapper {
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.mobileNode {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #E2E8F0;
+  border: 1px solid #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 15px;
+  color: rgba(13, 17, 29, 1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.mobileCardContent {
+  flex: 1;
+  padding-top: 4px;
+}
+
+.mobileStepTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: rgba(13, 17, 29, 1);
+  margin-bottom: 4px;
+}
+
+.mobileStepDesc {
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(82, 88, 102, 1);
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .sectionWrapper {
+    padding-left: 5% !important;
+    padding-right: 5% !important;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .headingText {
+    font-size: 32px;
+    font-weight: 700;
+  }
+}

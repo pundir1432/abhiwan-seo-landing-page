@@ -1,0 +1,352 @@
+.footerWrapper {
+  background-color: #050816;
+  color: #F0F6FC;
+  padding-top: 5rem;
+  padding-bottom: 3rem;
+  padding-left: 8% !important;
+  padding-right: 8% !important;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.brandLogoWrapper {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto 3rem auto;
+  text-align: center;
+}
+
+.brandLogoImg {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.globalPresenceTitle {
+  color: rgba(44, 114, 255, 1);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.desktopGlobalGrid {
+  position: relative;
+  padding-bottom: 3.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.desktopGlobalGrid::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 0.76px;
+  background: linear-gradient(90deg, #151836 0%, #A1A1A1 49.58%, #151836 100%);
+}
+
+.locationCol {
+  border-right: 0.76px solid;
+  border-image: linear-gradient(180deg, #151836 0%, #A1A1A1 49.58%, #151836 100%) 1;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.locationCol:last-child {
+  border-right: none;
+  border-image: none;
+}
+
+.locationIconImg {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.countryTitle {
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.addressText {
+  font-size: 10.5px;
+  font-weight: 400;
+  color: rgba(223, 223, 223, 1);
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.headOfficeLabel {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 1);
+  display: block;
+  margin-top: 2px;
+}
+
+.dividerLine {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.08);
+  margin: 3.5rem 0;
+  width: 100%;
+}
+
+.colHeaderTitle {
+  color: rgba(44, 114, 255, 1);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.linkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footerLink {
+  color: rgba(255, 255, 255, 1);
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footerLink:hover {
+  color: #C47BFF;
+}
+
+.socialGridMobile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.socialPill {
+  background: linear-gradient(91.58deg, #0A0D2D 1.34%, #101438 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 8px 14px;
+  color: rgba(255, 255, 255, 1);
+  font-size: 12px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 160px;
+  margin-bottom: 10px;
+  transition: all 0.2s ease;
+}
+
+.socialPill:hover {
+  background: rgba(196, 123, 255, 0.15);
+  border-color: rgba(196, 123, 255, 0.4);
+  color: #FFFFFF;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 10px;
+}
+
+.contactIcon {
+  color: rgba(157, 165, 181, 0.7);
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+.bottomBar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 3.5rem;
+}
+
+.bottomLink {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.bottomLink:hover {
+  color: #FFFFFF;
+}
+
+.copyrightText {
+  font-size: 12px;
+  color: #FFFFFF;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .footerWrapper {
+    padding-left: 5% !important;
+    padding-right: 5% !important;
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+  }
+
+  .brandLogoWrapper {
+    margin-bottom: 2rem;
+  }
+
+  .globalPresenceTitle {
+    font-size: 12px;
+    margin-bottom: 1.5rem;
+  }
+
+  .indiaCard {
+    text-align: center;
+    padding-bottom: 1.5rem;
+    margin-bottom: 0;
+    position: relative;
+  }
+
+  .indiaCard::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 0.85px;
+    background: linear-gradient(90deg, #0D0D0D 0%, #9E9E9E 49.58%, #0D0D0D 100%);
+  }
+
+  .grid2x2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    position: relative;
+  }
+
+  /* Full-width horizontal gradient line below US & UK (middle line) */
+  .grid2x2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 0.85px;
+    background: linear-gradient(90deg, #0D0D0D 0%, #9E9E9E 49.58%, #0D0D0D 100%);
+    z-index: 2;
+  }
+
+  /* Full-width horizontal gradient line below UAE & Canada (bottom line) */
+  .grid2x2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 0.85px;
+    background: linear-gradient(90deg, #0D0D0D 0%, #9E9E9E 49.58%, #0D0D0D 100%);
+    z-index: 2;
+  }
+
+  .gridCard {
+    text-align: center;
+    padding: 1.5rem 0.5rem;
+    position: relative;
+  }
+
+  /* Vertical gradient line between left (US/UAE) and right (UK/Canada) cards */
+  .gridCard:nth-child(odd)::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 0.85px;
+    background: linear-gradient(180deg, #0D0D0D 0%, #9E9E9E 49.58%, #0D0D0D 100%);
+  }
+
+  .dividerLine {
+    display: none;
+  }
+
+  .linksRow {
+    margin-top: 2.5rem;
+  }
+
+  .locationIconImg {
+    height: 36px;
+  }
+
+  .countryTitle {
+    font-size: 11px;
+  }
+
+  .addressText {
+    font-size: 9.5px;
+  }
+
+  .colHeaderTitle {
+    font-size: 13px;
+    margin-bottom: 1rem;
+  }
+
+  .socialGridMobile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .socialPill {
+    width: 100% !important;
+    margin-bottom: 0;
+    font-size: 11px;
+    padding: 8px 10px;
+  }
+
+  .bottomBar {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+    justify-content: center;
+    margin-top: 2rem;
+    border-top: none;
+    padding-top: 0;
+  }
+
+  .underlinedLink {
+    text-decoration: underline !important;
+  }
+
+  .mobileHr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 0.5rem 0 0.75rem 0;
+  }
+
+  .copyrightText {
+    font-size: 11px;
+  }
+}

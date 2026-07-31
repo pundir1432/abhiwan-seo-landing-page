@@ -1,0 +1,139 @@
+.sectionWrapper {
+  background-color: #F8FAFC;
+  color: #0F172A;
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  padding-left: 10% !important;
+  padding-right: 10% !important;
+  width: 100%;
+}
+
+.chapterSubtitle {
+  color: rgba(13, 17, 29, 0.85);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.chapterDivider {
+  display: inline-block;
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(115, 130, 255, 0.6) 0%, rgba(115, 130, 255, 0) 100%);
+  vertical-align: middle;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.headingText {
+  font-size: 44px;
+  font-weight: 700;
+  color: rgba(13, 17, 29, 1);
+  line-height: 1.2;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.subHeadingColor {
+  color: rgba(82, 88, 102, 1);
+}
+
+.bentoCard {
+  background: linear-gradient(180deg, rgba(13, 17, 29, 0.06) 0%, rgba(13, 17, 29, 0.02) 100%);
+  border: 1px solid rgba(13, 17, 29, 0.08);
+  border-radius: 26px;
+  padding: 1.5rem 1.75rem;
+  height: 160px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bentoCardFirst {
+  height: 100%;
+  min-height: 336px;
+}
+
+.bentoCard:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(180deg, rgba(13, 17, 29, 0.06) 0%, rgba(13, 17, 29, 0.02) 100%);
+  border: 1px solid rgba(115, 130, 255, 0.45);
+  box-shadow: 0px 0px 80px -10px rgba(115, 130, 255, 0.45);
+}
+
+.cardNum {
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(82, 88, 102, 0.7);
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.cardTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: rgba(13, 17, 29, 1);
+  margin-bottom: 6px;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.cardDesc {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(82, 88, 102, 1);
+  line-height: 1.5;
+  margin-bottom: 0;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .sectionWrapper {
+    padding-left: 5% !important;
+    padding-right: 5% !important;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .headingText {
+    font-size: 26px;
+  }
+
+  .bentoCard {
+    height: auto;
+    min-height: unset;
+    padding: 1.25rem 1.5rem;
+  }
+
+  .bentoCardFirst {
+    min-height: unset;
+    height: auto;
+  }
+
+  .cardTitle {
+    font-size: 18px;
+  }
+
+  .cardDesc {
+    font-size: 13px;
+  }
+
+  .desktopGrid {display:none;}
+  .mobileCarousel {
+    display:flex;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;
+    gap:1rem;
+    padding-bottom:1rem;
+    scroll-behavior: smooth;
+  }
+  .mobileCarousel::-webkit-scrollbar {display:none;}
+  .carouselItem {
+    flex:0 0 100%;
+    scroll-snap-align:start;
+  }
+}

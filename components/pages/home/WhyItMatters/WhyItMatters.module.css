@@ -1,0 +1,164 @@
+.sectionWrapper {
+  background-color: #050816;
+  color: #F0F6FC;
+  padding-top: 5rem;
+  padding-bottom: 7rem;
+  padding-left: 10% !important;
+  padding-right: 10% !important;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.topLine {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(180deg, rgba(196, 123, 255, 0.6) 0%, rgba(196, 123, 255, 0) 100%);
+  pointer-events: none;
+}
+
+.topGlowDot {
+  position: absolute;
+  top: 50px;
+  left: 65%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #C47BFF;
+  box-shadow: 0 0 12px #C47BFF;
+  pointer-events: none;
+}
+
+.bottomLine {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(0deg, rgba(196, 123, 255, 0.6) 0%, rgba(196, 123, 255, 0) 100%);
+  pointer-events: none;
+}
+
+.bottomGlowDot {
+  position: absolute;
+  bottom: 40px;
+  left: 65%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #C47BFF;
+  box-shadow: 0 0 12px #C47BFF;
+  pointer-events: none;
+}
+
+.chapterSubtitle {
+  color: rgba(240, 246, 252, 0.85);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.chapterDivider {
+  display: inline-block;
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(115, 130, 255, 0.6) 0%, rgba(115, 130, 255, 0) 100%);
+  vertical-align: middle;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.headingText {
+  font-size: 44px;
+  font-weight: 700;
+  color: #F0F6FC;
+  line-height: 1.2;
+  font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
+}
+
+.benefitCard {
+  background: linear-gradient(180deg, rgba(240, 246, 252, 0.04) 0%, rgba(240, 246, 252, 0.015) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  padding: 1.5rem 2.5rem 1.5rem 1.5rem;
+  height: 100%;
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.benefitCard:hover {
+  background: linear-gradient(180deg, rgba(240, 246, 252, 0.08) 0%, rgba(240, 246, 252, 0.03) 100%);
+  border-color: rgba(196, 123, 255, 0.3);
+  transform: translateY(-3px);
+}
+
+.numberPill {
+  font-size: 11px;
+  font-weight: 600;
+  color: #C47BFF;
+  background: rgba(196, 123, 255, 0.15);
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+
+.cardText {
+  font-size: 14px;
+  color: rgba(157, 165, 181, 1);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.cardDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #C47BFF;
+  box-shadow: 0 0 8px #C47BFF;
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.85;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .sectionWrapper {
+    padding-left: 5% !important;
+    padding-right: 5% !important;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .topLine,
+  .topGlowDot,
+  .bottomLine,
+  .bottomGlowDot {
+    display: none;
+  }
+
+  .headingText {
+    font-size: 26px;
+  }
+
+  .benefitCard {
+    padding: 1.25rem 2rem 1.25rem 1.25rem;
+  }
+
+  .cardText {
+    font-size: 13px;
+  }
+}
