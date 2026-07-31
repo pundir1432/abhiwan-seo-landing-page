@@ -45,18 +45,111 @@ export default function WhyChooseAbhiwan({ data }: WhyChooseAbhiwanProps) {
           </h2>
         </div>
 
-        <div className={`row g-4 ${styles.desktopGrid} d-none d-md-flex`}>
-          {cards.map((item, idx) => (
-            <div data-aos="fade-up" key={idx} className={idx === 0 ? "col-12 col-lg-6" : "col-12 col-md-6 col-lg-3"}>
-              <div className={`${styles.bentoCard} ${idx === 0 ? styles.bentoCardFirst : ""}`}>
-                <span className={styles.cardNum}>{item.num}</span>
-                <div className={idx === 0 ? "mt-auto" : ""}>
-                  <h3 className={styles.cardTitle}>{item.title}</h3>
-                  <p className={styles.cardDesc}>{item.desc}</p>
-                </div>
+        <div className={`${styles.desktopGrid} d-none d-md-flex flex-column gap-4`}>
+          {/* Row 1: 1 Card on Left, 2 Vertical Cards on Right */}
+          {cards.length >= 3 && (
+            <div className="row g-4">
+              <div data-aos="fade-up" className="col-12 col-lg-6">
+                {cards[0] && (
+                  <div className={`${styles.bentoCard} ${styles.bentoCardFirst}`}>
+                    <span className={styles.cardNum}>{cards[0].num}</span>
+                    <div className="mt-auto">
+                      <h3 className={styles.cardTitle}>{cards[0].title}</h3>
+                      <p className={styles.cardDesc}>{cards[0].desc}</p>
+                    </div>
+                  </div>
+                )}
+              </div>
+              <div className="col-12 col-lg-6 d-flex flex-column gap-4">
+                {cards[1] && (
+                  <div data-aos="fade-up" className={styles.bentoCard}>
+                    <span className={styles.cardNum}>{cards[1].num}</span>
+                    <div>
+                      <h3 className={styles.cardTitle}>{cards[1].title}</h3>
+                      <p className={styles.cardDesc}>{cards[1].desc}</p>
+                    </div>
+                  </div>
+                )}
+                {cards[2] && (
+                  <div data-aos="fade-up" className={styles.bentoCard}>
+                    <span className={styles.cardNum}>{cards[2].num}</span>
+                    <div>
+                      <h3 className={styles.cardTitle}>{cards[2].title}</h3>
+                      <p className={styles.cardDesc}>{cards[2].desc}</p>
+                    </div>
+                  </div>
+                )}
               </div>
             </div>
-          ))}
+          )}
+
+          {/* Row 2: 3 Cards */}
+          {cards.length > 3 && (
+            <div className="row g-4">
+              {cards.slice(3, 6).map((item, idx) => (
+                <div data-aos="fade-up" key={idx} className="col-12 col-lg-4">
+                  <div className={styles.bentoCard}>
+                    <span className={styles.cardNum}>{item.num}</span>
+                    <div>
+                      <h3 className={styles.cardTitle}>{item.title}</h3>
+                      <p className={styles.cardDesc}>{item.desc}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {/* Row 3: 2 Cards */}
+          {cards.length > 6 && (
+            <div className="row g-4">
+              {cards.slice(6, 8).map((item, idx) => (
+                <div data-aos="fade-up" key={idx} className="col-12 col-lg-6">
+                  <div className={styles.bentoCard}>
+                    <span className={styles.cardNum}>{item.num}</span>
+                    <div>
+                      <h3 className={styles.cardTitle}>{item.title}</h3>
+                      <p className={styles.cardDesc}>{item.desc}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {/* Row 4: 2 Cards */}
+          {cards.length > 8 && (
+            <div className="row g-4">
+              {cards.slice(8, 10).map((item, idx) => (
+                <div data-aos="fade-up" key={idx} className="col-12 col-lg-6">
+                  <div className={styles.bentoCard}>
+                    <span className={styles.cardNum}>{item.num}</span>
+                    <div>
+                      <h3 className={styles.cardTitle}>{item.title}</h3>
+                      <p className={styles.cardDesc}>{item.desc}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {/* Any remaining cards */}
+          {cards.length > 10 && (
+            <div className="row g-4">
+              {cards.slice(10).map((item, idx) => (
+                <div data-aos="fade-up" key={idx} className="col-12 col-lg-6">
+                  <div className={styles.bentoCard}>
+                    <span className={styles.cardNum}>{item.num}</span>
+                    <div>
+                      <h3 className={styles.cardTitle}>{item.title}</h3>
+                      <p className={styles.cardDesc}>{item.desc}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="d-flex flex-column gap-3 d-md-none">
