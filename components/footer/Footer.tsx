@@ -153,36 +153,36 @@ export default function Footer() {
           <div className="col-12 col-md-4 col-lg-2">
             <h4 className={styles.colHeaderTitle}>FOLLOW US ON</h4>
             <div className={styles.socialGridMobile}>
-              <Link href="#" className={styles.socialPill}>
+              <a href="https://www.facebook.com/abhiwantechnology/" target="_blank" rel="noopener noreferrer" className={styles.socialPill}>
                 <FaFacebook size={18} color="white" /> Facebook
-              </Link>
-              <Link href="#" className={styles.socialPill}>
+              </a>
+              <a href="https://www.instagram.com/abhiwantechnology/" target="_blank" rel="noopener noreferrer" className={styles.socialPill}>
                 <FaInstagram size={18} color="white" /> Instagram
-              </Link>
-              <Link href="#" className={styles.socialPill}>
+              </a>
+              <a href="https://x.com/abhiwantech" target="_blank" rel="noopener noreferrer" className={styles.socialPill}>
                 <FaXTwitter size={18} color="white" /> X
-              </Link>
-              <Link href="#" className={styles.socialPill}>
+              </a>
+              <a href="https://www.linkedin.com/company/abhiwan-technology-pvt-ltd/" target="_blank" rel="noopener noreferrer" className={styles.socialPill}>
                 <FaLinkedin size={18} color="white" /> LinkedIn
-              </Link>
+              </a>
             </div>
           </div>
 
           <div className="col-12 col-md-4 col-lg-3">
             <h4 className={styles.colHeaderTitle}>CONTACT US</h4>
             <div>
-              <div className={styles.contactItem}>
+              <a href="tel:+919599145850" className={`${styles.contactItem} text-decoration-none`}>
                 <FaPhone className={styles.contactIcon} />
-                <span><strong>For Sales :</strong> +91 - 95991458505</span>
-              </div>
-              <div className={styles.contactItem}>
+                <span><strong>For Sales :</strong> +91 - 9599145850</span>
+              </a>
+              <a href="tel:+919910655805" className={`${styles.contactItem} text-decoration-none`}>
                 <FaPhone className={styles.contactIcon} />
                 <span><strong>For HR :</strong> +91 - 9910655805</span>
-              </div>
-              <div className={styles.contactItem}>
+              </a>
+              <a href="mailto:sales@abhiwan.com" className={`${styles.contactItem} text-decoration-none`}>
                 <FaEnvelope className={styles.contactIcon} />
                 <span><strong>Mail Us :</strong> sales@abhiwan.com</span>
-              </div>
+              </a>
             </div>
           </div>
         </div>

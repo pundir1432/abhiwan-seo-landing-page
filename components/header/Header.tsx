@@ -42,7 +42,7 @@ export default function Header() {
             <Link href="#" className={styles.headerNavLink}>
               About Us
             </Link>
-            <Link href="#" className={styles.headerNavLink}>
+            <Link href="#contact" className={styles.headerNavLink}>
               Contact Us
             </Link>
           </nav>
@@ -99,7 +99,7 @@ export default function Header() {
                 About Us
               </Link>
               <Link
-                href="#"
+                href="#contact"
                 className={`${styles.headerNavLink} py-2 fs-6 border-bottom border-secondary border-opacity-25`}
                 onClick={() => setMobileMenuOpen(false)}
               >
