@@ -168,6 +168,11 @@
   font-size: 12px;
   color: rgba(255, 255, 255, 1);
   margin-bottom: 10px;
+  transition: color 0.2s ease;
+}
+
+.contactItem:hover {
+  color: #C47BFF;
 }
 
 .contactIcon {
