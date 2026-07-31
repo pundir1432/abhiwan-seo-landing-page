@@ -19,7 +19,7 @@ export default function BuildTogether() {
   };
 
   return (
-    <section className={styles.sectionWrapper}>
+    <section id="contact" className={styles.sectionWrapper}>
       <div className={styles.topLine} />
       <div className={styles.topGlowDot} />
       <div className={styles.bottomLine} />

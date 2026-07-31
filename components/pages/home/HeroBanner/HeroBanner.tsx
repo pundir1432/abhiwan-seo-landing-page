@@ -23,7 +23,7 @@ export default function HeroBanner({ data }: HeroBannerProps) {
   const bullets = data?.bullets && data.bullets.length > 0 ? data.bullets : defaultBulletPoints;
   const imageSrc = data?.image || "/images/bannerimg.png";
   const ctaText = data?.cta?.text || "Schedule a call";
-  const ctaLink = data?.cta?.link || "tel:+919599145850";
+  const ctaLink = (data?.cta?.link && data.cta.link !== "#contact") ? data.cta.link : "tel:+919599145850";
 
   return (
     <section className={styles.bannerBgWrapper}>
