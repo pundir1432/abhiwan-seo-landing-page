@@ -15,6 +15,7 @@ import BuildTogether from "@/components/pages/home/BuildTogether/BuildTogether";
 import FaqSection from "@/components/pages/home/FaqSection/FaqSection";
 import Footer from "@/components/footer/Footer";
 import ScrollReveal from "@/components/common/ScrollReveal";
+import NotFound from "@/app/not-found";
 import { SeoPageData } from "@/lib/getSeoPage";
 
 interface SeoPageTemplateProps {
@@ -22,6 +23,9 @@ interface SeoPageTemplateProps {
 }
 
 export default function SeoPageTemplate({ data }: SeoPageTemplateProps) {
+  if (!data || !data.hero) {
+    return <NotFound />;
+  }
   return (
     <main className="min-h-screen bg-dark text-light d-flex flex-column">
       <Header />

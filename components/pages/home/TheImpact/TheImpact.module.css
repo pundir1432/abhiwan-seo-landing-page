@@ -1,10 +1,10 @@
 .sectionWrapper {
   background-color: #050816;
   color: #F0F6FC;
-  padding-top: 6rem;
-  padding-bottom: 6rem;
-  padding-left: 10% !important;
-  padding-right: 10% !important;
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
   width: 100%;
   text-align: center;
   position: relative;
@@ -110,12 +110,12 @@
 }
 
 /* ===== MOBILE RESPONSIVE ===== */
-@media (max-width: 768px) {
+@media (min-width: 320px) and (max-width: 768px) {
   .sectionWrapper {
-    padding-left: 5% !important;
-    padding-right: 5% !important;
-    padding-top: 3rem;
-    padding-bottom: 3rem;
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
   .topLine,

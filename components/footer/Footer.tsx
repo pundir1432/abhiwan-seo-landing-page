@@ -44,7 +44,7 @@ export default function Footer() {
 
   return (
     <footer data-aos="fade-up" className={styles.footerWrapper}>
-      <div className="container-fluid px-0">
+      <div className="container-fluid px-3 px-md-5 mx-auto" style={{ maxWidth: "1320px" }}>
         <div className={styles.brandLogoWrapper}>
           <Image
             src="/images/abhiwanimg.png"

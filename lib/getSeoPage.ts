@@ -76,6 +76,55 @@ export interface SeoPageData {
   }>;
 }
 
+export const SUPPORTED_CITIES = [
+  "noida",
+  "delhi",
+  "mumbai",
+  "bengaluru",
+  "bangalore",
+  "hyderabad",
+  "gurgaon",
+  "gurugram",
+  "pune",
+  "chennai",
+  "kolkata",
+  "ahmedabad",
+  "jaipur",
+  "chandigarh",
+  "india",
+  "london",
+  "dubai",
+  "california",
+  "ca",
+  "new-york",
+  "san-francisco",
+  "singapore"
+];
+
+export const SUPPORTED_CATEGORIES = [
+  "telegram-game-development",
+  "virtual-reality",
+  "augmented-reality",
+  "game-development",
+  "web-development",
+  "app-development",
+  "blockchain-development",
+  "adver-gaming",
+  "esports-games",
+  "3d-game-art",
+  "3d-product-modelling",
+  "digital-twin",
+  "interactive-kiosks",
+  "ai-ml",
+  "digital-marketing"
+];
+
+export function isSupportedCity(city: string): boolean {
+  if (!city) return false;
+  const normalized = city.toLowerCase().trim().replace(/\s+/g, "-");
+  return SUPPORTED_CITIES.includes(normalized);
+}
+
 function formatTitleCase(str: string): string {
   return str
     .split("-")
@@ -97,12 +146,17 @@ export function getSeoPage(slugPath: string): SeoPageData | null {
     return pages[normalizedSlug];
   }
 
-  // 3. Dynamic Auto-Generator for new Category/City combinations (Scalability for 100s/1000s of URLs)
+  // 3. Dynamic Auto-Generator for validated Category/City combinations
   const parts = normalizedSlug.split("/").filter(Boolean);
   if (parts.length >= 2) {
     const rawCategory = parts[0];
     const rawCity = parts[parts.length - 1];
     const rawIndustry = parts.length > 2 ? parts[1] : undefined;
+
+    // Strict validation: Reject unsupported cities or malformed city names
+    if (!isSupportedCity(rawCity)) {
+      return null;
+    }
 
     const category = formatTitleCase(rawCategory);
     const city = formatTitleCase(rawCity);

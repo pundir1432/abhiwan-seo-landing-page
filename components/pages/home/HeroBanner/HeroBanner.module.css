@@ -2,10 +2,10 @@
   background: #06091A;
   position: relative;
   overflow: hidden;
-  padding-top: 2rem;
-  padding-bottom: 3rem;
-  padding-left: 10% !important;
-  padding-right: 10% !important;
+  padding-top: 2.5rem;
+  padding-bottom: 3.5rem;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
   width: 100%;
 }
 
@@ -49,9 +49,9 @@
 }
 
 .gradientHeading {
-  font-size: 50px;
+  font-size: clamp(2rem, 4.5vw, 3.125rem);
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.18;
   color: #F0F6FC;
   font-family: var(--font-inter-tight), 'Inter Tight', sans-serif !important;
 }
@@ -66,7 +66,7 @@
 }
 
 .bannerDescription {
-  font-size: 17px;
+  font-size: clamp(0.95rem, 1.5vw, 1.0625rem);
   font-weight: 400;
   color: rgba(157, 165, 181, 1);
   line-height: 1.6;
@@ -81,13 +81,14 @@
   border-radius: 2px;
   margin-right: 10px;
   flex-shrink: 0;
-  margin-top: 10px;
+  margin-top: 8px;
 }
 
 .bulletItem {
   color: rgba(157, 165, 181, 1);
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 400;
+  line-height: 1.5;
 }
 
 .btnSchedule {
@@ -136,15 +137,15 @@
 }
 
 .bannerImg {
-  width: 757px;
-  height: 436px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 757px;
+  height: auto;
   object-fit: contain;
   filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.5));
 }
 
 .trustBrandsSection {
-  margin-top: 2.5rem;
+  margin-top: 2rem;
 }
 
 .trustLabel {
@@ -155,19 +156,13 @@
   text-transform: uppercase;
 }
 
-@media (max-width: 991px) {
-  .gradientHeading {
-    font-size: 34px;
-  }
-}
-
-/* ===== MOBILE RESPONSIVE ===== */
-@media (max-width: 768px) {
+/* ===== TABLET & MOBILE RESPONSIVE ===== */
+@media (min-width: 320px) and (max-width: 768px) {
   .bannerBgWrapper {
-    padding-left: 5% !important;
-    padding-right: 5% !important;
-    padding-top: 1.5rem;
-    padding-bottom: 2rem;
+    padding-top: 1.5rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
   .heroGlow {
@@ -182,18 +177,20 @@
     justify-content: center !important;
   }
 
-  .gradientHeading {
-    font-size: 30px;
-    text-align: center;
-  }
-
   .bannerDescription {
-    font-size: 14px;
     text-align: center;
   }
 
   .bulletListMobile {
     display: none !important;
+  }
+
+  .purpleGradientText {
+    background: linear-gradient(90deg, #C47BFF 0%, #A855F7 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    color: #C47BFF !important;
   }
 
   .ctaWrapperMobile {
@@ -205,8 +202,8 @@
   .btnExplore {
     width: 100%;
     justify-content: center;
-    padding: 16px 24px;
-    font-size: 15px;
+    padding: 14px 20px;
+    font-size: 14.5px;
   }
 
   .bannerImg {

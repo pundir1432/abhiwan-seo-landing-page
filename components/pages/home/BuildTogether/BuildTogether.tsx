@@ -25,7 +25,7 @@ export default function BuildTogether() {
       <div className={styles.bottomLine} />
       <div className={styles.bottomGlowDot} />
 
-      <div className="container-fluid px-0 position-relative z-2">
+      <div className="container-fluid px-3 px-md-5 mx-auto position-relative z-2" style={{ maxWidth: "1320px" }}>
         <div data-aos="fade-up" className={styles.cardContainer}>
           <div className="row gy-5 align-items-center">
             <div className="col-12 col-lg-6">

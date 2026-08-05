@@ -1,10 +1,17 @@
 .sectionWrapper {
-  background-color: rgba(245, 247, 250, 1);
+  background-color: #F5F7FA;
   color: #0F172A;
-  padding-top: 5rem;
-  padding-bottom: 5rem;
-  padding-left: 10% !important;
-  padding-right: 10% !important;
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  width: 100%;
+}
+
+.leftContentBox {
+  background-color: #F9FAFD;
+  border-radius: 1.5rem;
+  padding: 2.25rem;
   width: 100%;
 }
 
@@ -28,7 +35,7 @@
 }
 
 .headingText {
-  font-size: 44px;
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
   font-weight: 700;
   color: rgba(13, 17, 29, 1);
   line-height: 1.2;
@@ -36,7 +43,7 @@
 }
 
 .paragraphText {
-  font-size: 17px;
+  font-size: clamp(0.95rem, 1.4vw, 1.0625rem);
   font-weight: 400;
   color: rgba(82, 88, 102, 1);
   line-height: 1.6;
@@ -44,34 +51,42 @@
 }
 
 .graphicImg {
-  width: 596.39px;
-  height: 715.27px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 596px;
+  height: auto;
+  max-height: 550px;
   object-fit: contain;
   margin-left: auto;
+  display: block;
 }
 
 /* ===== MOBILE RESPONSIVE ===== */
-@media (max-width: 768px) {
+@media (min-width: 320px) and (max-width: 768px) {
   .sectionWrapper {
-    padding-left: 5% !important;
-    padding-right: 5% !important;
-    padding-top: 3rem;
-    padding-bottom: 3rem;
+    background-color: #F9FAFD !important;
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
-  .headingText {
-    font-size: 26px;
-  }
-
-  .paragraphText {
-    font-size: 14px;
+  .leftContentBox {
+    background-color: transparent !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
   }
 
   .graphicImg {
-    height: 262px;
-    width: 100%;
-    margin-left: 0;
-    margin-top: -10px;
+    height: 320px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    margin-top: 1rem !important;
+    margin-bottom: 1rem !important;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
   }
 }

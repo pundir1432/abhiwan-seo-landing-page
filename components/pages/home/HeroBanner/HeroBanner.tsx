@@ -29,7 +29,7 @@ export default function HeroBanner({ data }: HeroBannerProps) {
     <section className={styles.bannerBgWrapper}>
       <div className={styles.heroGlow} />
 
-      <div className="container-fluid max-w-7xl mx-auto px-0">
+      <div className="container-fluid px-3 px-md-5 mx-auto" style={{ maxWidth: "1320px" }}>
         <div className="row align-items-center gy-5">
           <div className={`col-12 col-lg-6 z-2 ${styles.bannerContentMobile}`}>
             <div data-aos="fade-up" className={`d-flex align-items-center gap-2 mb-3 ${styles.chapterSubtitleWrapper}`}>
@@ -42,7 +42,15 @@ export default function HeroBanner({ data }: HeroBannerProps) {
             <h1 data-aos="fade-up" className={`${styles.gradientHeading} mb-4`}>
               {data?.title ? (
                 <>
-                  {data.title}{" "}
+                  {data.title.includes("Automotive") ? (
+                    <>
+                      {data.title.replace("Automotive Industry", "").trim()}{" "}
+                      Automotive <br className="d-md-none" />
+                      Industry <br className="d-md-none" />
+                    </>
+                  ) : (
+                    data.title
+                  )}{" "}
                   {data.highlightText && (
                     <span className={styles.purpleGradientText}>{data.highlightText}</span>
                   )}
@@ -51,7 +59,8 @@ export default function HeroBanner({ data }: HeroBannerProps) {
                 <>
                   Virtual Showroom <br className="d-none d-sm-inline" />
                   <span className={styles.purpleGradientText}>Development for</span> <br className="d-none d-sm-inline" />
-                  Automotive Industry <br className="d-none d-sm-inline" />
+                  Automotive <br className="d-md-none" />
+                  Industry <br className="d-md-none" />
                   in Noida
                 </>
               )}
@@ -64,7 +73,7 @@ export default function HeroBanner({ data }: HeroBannerProps) {
             </p>
 
             {bullets.length > 0 && (
-              <ul data-aos="fade-up" className={`list-unstyled mb-4 d-flex flex-column gap-3 ${styles.bulletListMobile}`}>
+              <ul data-aos="fade-up" className={`list-unstyled mb-4 d-none d-md-flex flex-column gap-3 ${styles.bulletListMobile}`}>
                 {bullets.map((point, index) => (
                   <li key={index} className="d-flex align-items-start text-start">
                     <span className={styles.bulletDash}></span>

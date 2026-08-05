@@ -1,10 +1,10 @@
 .sectionWrapper {
   background-color: #F8FAFC;
   color: #0F172A;
-  padding-top: 10rem;
-  padding-bottom: 10rem;
-  padding-left: 10% !important;
-  padding-right: 10% !important;
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
   width: 100%;
 }
 
@@ -18,7 +18,7 @@
 }
 
 .headingText {
-  font-size: 40px;
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
   font-weight: 700;
   color: rgba(13, 17, 29, 1);
   line-height: 1.2;
@@ -96,12 +96,12 @@
 }
 
 /* ===== MOBILE RESPONSIVE ===== */
-@media (max-width: 768px) {
+@media (min-width: 320px) and (max-width: 768px) {
   .sectionWrapper {
-    padding-left: 5% !important;
-    padding-right: 5% !important;
-    padding-top: 3.5rem;
-    padding-bottom: 3.5rem;
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
   .headingText {

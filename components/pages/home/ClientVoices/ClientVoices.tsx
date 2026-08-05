@@ -38,7 +38,7 @@ export default function ClientVoices({ items }: ClientVoicesProps) {
 
   return (
     <section className={styles.sectionWrapper}>
-      <div className="container-fluid px-0 position-relative z-2">
+      <div className="container-fluid px-3 px-md-5 mx-auto position-relative z-2" style={{ maxWidth: "1320px" }}>
         <div data-aos="fade-up" className="mb-5">
           <span className={`${styles.chapterSubtitle} mb-3 d-block`}>CLIENT VOICES</span>
           <h2 className={styles.headingText}>

@@ -61,7 +61,7 @@ export default function FaqSection({ items }: FaqSectionProps) {
 
   return (
     <section className={styles.sectionWrapper}>
-      <div className="container-fluid px-0">
+      <div className="container-fluid px-3 px-md-5 mx-auto" style={{ maxWidth: "1320px" }}>
         <div data-aos="fade-up" className="text-center">
           <span className={`${styles.chapterSubtitle} mb-2 d-block`}>FAQS</span>
           <h2 className={styles.headingText}>Frequently asked.</h2>

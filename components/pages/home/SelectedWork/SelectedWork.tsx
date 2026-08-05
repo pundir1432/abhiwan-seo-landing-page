@@ -12,7 +12,7 @@ export default function SelectedWork() {
       <div className={styles.bottomLine} />
       <div className={styles.bottomGlowDot} />
 
-      <div className="container-fluid px-0 position-relative z-2">
+      <div className="container-fluid px-3 px-md-5 mx-auto position-relative z-2" style={{ maxWidth: "1320px" }}>
         <div data-aos="fade-up" className="mb-5">
           <div className="d-flex align-items-center gap-2 mb-3">
             <span style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: "#C47BFF", display: "inline-block" }}></span>

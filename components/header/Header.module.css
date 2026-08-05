@@ -1,9 +1,9 @@
 .headerWrapper {
   width: 100%;
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-  padding-left: 10% !important;
-  padding-right: 10% !important;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -13,12 +13,12 @@
   transition: all 0.3s ease;
 }
 
-@media (max-width: 768px) {
+@media (min-width: 320px) and (max-width: 768px) {
   .headerWrapper {
-    padding-top: 0 !important;
-    padding-bottom: 0 !important;
-    padding-left: 4% !important;
-    padding-right: 4% !important;
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
   .headerPillBg {
@@ -26,10 +26,7 @@
     box-shadow: none !important;
     border: none !important;
     backdrop-filter: none !important;
-    padding-left: 0;
-    padding-right: 0;
-    padding-top: 0;
-    padding-bottom: 0;
+    padding: 0.25rem 0;
   }
 }
 
