@@ -73,19 +73,21 @@ export default function CitySelector({
     <div className={styles.selectorWrapper}>
       <div className={styles.titleLabel}>Check Location & Service Availability</div>
       <div className={styles.inputGroup}>
-        <FaSearch className={styles.searchIcon} />
-        <input
-          type="text"
-          className={styles.searchInput}
-          placeholder="Enter city (e.g. Noida, Mumbai, London, Dubai)..."
-          value={inputCity}
-          onChange={(e) => {
-            setInputCity(e.target.value);
-            if (errorMsg) setErrorMsg(null);
-            if (successMsg) setSuccessMsg(null);
-          }}
-          onKeyDown={handleKeyDown}
-        />
+        <div className={styles.inputWrapper}>
+          <FaSearch className={styles.searchIcon} />
+          <input
+            type="text"
+            className={styles.searchInput}
+            placeholder="Enter city (e.g. Noida, Mumbai, London, Dubai)..."
+            value={inputCity}
+            onChange={(e) => {
+              setInputCity(e.target.value);
+              if (errorMsg) setErrorMsg(null);
+              if (successMsg) setSuccessMsg(null);
+            }}
+            onKeyDown={handleKeyDown}
+          />
+        </div>
         <button
           type="button"
           className={styles.checkBtn}
