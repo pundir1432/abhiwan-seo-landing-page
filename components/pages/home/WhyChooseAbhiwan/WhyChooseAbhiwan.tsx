@@ -30,7 +30,7 @@ export default function WhyChooseAbhiwan({ data }: WhyChooseAbhiwanProps) {
 
   return (
     <section className={styles.sectionWrapper}>
-      <div className="container-fluid px-0">
+      <div className="container-fluid px-3 px-md-5 mx-auto" style={{ maxWidth: "1320px" }}>
         <div data-aos="fade-up" className="mb-5">
           <div className="d-flex align-items-center gap-2 mb-3">
             <span style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: "#C47BFF", display: "inline-block" }}></span>

@@ -23,46 +23,45 @@ export default function DigitalShift({ data }: DigitalShiftProps) {
 
   return (
     <section className={styles.sectionWrapper}>
-      <div className="container-fluid px-0">
+      <div className="container-fluid px-3 px-md-5 mx-auto" style={{ maxWidth: "1320px" }}>
         <div className="row align-items-center gy-5">
           <div data-aos="fade-up" className="col-12 col-lg-6">
             <div className="d-flex align-items-center gap-2 mb-3">
-              <span style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: "rgba(13, 17, 29, 0.85)", display: "inline-block" }}></span>
+              <span style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: "#8B5CF6", display: "inline-block" }}></span>
               <span className={styles.chapterSubtitle}>
                 {chapter} <span className={styles.chapterDivider}></span> {subtitle}
               </span>
             </div>
+            <div className={styles.leftContentBox}>
+              <h2 className={`${styles.headingText} mb-4`}>
+                {title}{" "}
+                {highlightText && (
+                  <span className="purple-gradient-text">{highlightText}</span>
+                )}
+              </h2>
 
-            <h2 className={`${styles.headingText} mb-4`}>
-              {title}{" "}
-              {highlightText && (
-                <span className="purple-gradient-text">{highlightText}</span>
-              )}
-            </h2>
-
-            {content.map((paragraph, idx) => (
-              <p key={idx} className={`${styles.paragraphText} ${idx < content.length - 1 ? "mb-3" : ""}`}>
-                {paragraph}
-              </p>
-            ))}
+              {content.map((paragraph, idx) => (
+                <p key={idx} className={`${styles.paragraphText} ${idx < content.length - 1 ? "mb-3" : ""}`}>
+                  {paragraph}
+                </p>
+              ))}
+            </div>
           </div>
 
           <div data-aos="fade-up" className="col-12 col-lg-6 text-center text-lg-end d-flex justify-content-center justify-content-lg-end">
-            <div className="position-relative d-inline-block">
-              <Image
-                src={imageSrc}
-                alt={title}
-                width={596}
-                height={715}
-                priority
-                className={`img-fluid rounded-4 ${styles.graphicImg}`}
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.onerror = null;
-                  target.src = "/images/DigitalShiftimg.png";
-                }}
-              />
-            </div>
+            <Image
+              src={imageSrc}
+              alt={title}
+              width={596}
+              height={715}
+              priority
+              className={`img-fluid ${styles.graphicImg}`}
+              onError={(e) => {
+                const target = e.target as HTMLImageElement;
+                target.onerror = null;
+                target.src = "/images/DigitalShiftimg.png";
+              }}
+            />
           </div>
         </div>
       </div>

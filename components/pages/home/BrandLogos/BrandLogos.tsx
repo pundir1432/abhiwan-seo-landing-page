@@ -32,7 +32,7 @@ export default function BrandLogos({ items }: BrandLogosProps) {
 
   return (
     <section data-aos="fade-up" className={styles.brandSection}>
-      <div className="container-fluid px-0">
+      <div className="container-fluid px-3 px-md-5 mx-auto" style={{ maxWidth: "1320px" }}>
         <div className="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
 
           <div className={`w-100 ${styles.logosRowContainer} d-none d-md-flex`}>

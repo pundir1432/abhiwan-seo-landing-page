@@ -11,7 +11,7 @@ export default function Header() {
 
   return (
     <header className={styles.headerWrapper}>
-      <div className="container-fluid px-0">
+      <div className="container-fluid px-3 px-md-5 mx-auto" style={{ maxWidth: "1320px" }}>
         <div className={`d-flex align-items-center justify-content-between ${styles.headerPillBg}`}>
           <Link href="/" className="d-flex align-items-center text-decoration-none">
             <Image

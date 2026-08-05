@@ -1,11 +1,16 @@
 .sectionWrapper {
-  background-color: #F8FAFC;
+  background-color: #F5F7FA;
   color: #0F172A;
-  padding-top: 6rem;
-  padding-bottom: 6rem;
-  padding-left: 10% !important;
-  padding-right: 10% !important;
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
   width: 100%;
+  border: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  outline: none !important;
+  box-shadow: none !important;
 }
 
 .chapterSubtitle {
@@ -28,7 +33,7 @@
 }
 
 .headingText {
-  font-size: 44px;
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
   font-weight: 700;
   color: rgba(13, 17, 29, 1);
   line-height: 1.2;
@@ -91,12 +96,23 @@
 }
 
 /* ===== MOBILE RESPONSIVE ===== */
-@media (max-width: 768px) {
+@media (max-width: 991px) {
   .sectionWrapper {
-    padding-left: 5% !important;
-    padding-right: 5% !important;
-    padding-top: 3rem;
-    padding-bottom: 3rem;
+    background-color: #F5F7FA !important;
+    border: none !important;
+    border-top: none !important;
+    border-bottom: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding-top: 1rem !important;
+    padding-bottom: 3rem !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .chapterDivider {
+    display: none !important;
   }
 
   .headingText {
@@ -122,19 +138,26 @@
     font-size: 13px;
   }
 
-  .desktopGrid {display:none;}
+  .desktopGrid {
+    display: none;
+  }
+
   .mobileCarousel {
-    display:flex;
-    overflow-x:auto;
-    scroll-snap-type:x mandatory;
-    -webkit-overflow-scrolling:touch;
-    gap:1rem;
-    padding-bottom:1rem;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 1rem;
+    padding-bottom: 1rem;
     scroll-behavior: smooth;
   }
-  .mobileCarousel::-webkit-scrollbar {display:none;}
+
+  .mobileCarousel::-webkit-scrollbar {
+    display: none;
+  }
+
   .carouselItem {
-    flex:0 0 100%;
-    scroll-snap-align:start;
+    flex: 0 0 100%;
+    scroll-snap-align: start;
   }
 }

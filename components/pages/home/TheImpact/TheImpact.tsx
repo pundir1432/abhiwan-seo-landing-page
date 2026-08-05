@@ -24,7 +24,7 @@ export default function TheImpact({ data }: TheImpactProps) {
       <div className={styles.bottomGlowDot} />
       <div className={styles.heroGlow} />
 
-      <div className="container-fluid px-0 position-relative z-2">
+      <div className="container-fluid px-3 px-md-5 mx-auto position-relative z-2" style={{ maxWidth: "1320px" }}>
         <div data-aos="fade-up" className="d-flex align-items-center justify-content-center gap-2 mb-4">
           <span style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: "#C47BFF", display: "inline-block" }}></span>
           <span className={styles.chapterSubtitle}>
